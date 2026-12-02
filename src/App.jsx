@@ -7,11 +7,12 @@ import LoadMore from './components/Load-more-button/index'
 import QRcode from './components/qrcode/index'
 import './App.css'
 import LightDark from './components/light-dark-theme/index'
+import Scrolldown from './components/scrolldown/index'
 function App() {
 
   return (
     <>
-      <LightDark />
+      <Scrolldown />
     </>
   )
 }

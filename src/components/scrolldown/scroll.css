@@ -1,0 +1,32 @@
+.scrollbar {
+    height: 20vh;
+    background-color: aqua;
+    position: relative;
+    position: sticky;
+    top: 0;
+}
+
+.progressbar {
+
+    position: absolute;
+    bottom: 0;
+    height: 20px;
+    width: 100%;
+
+    background-color: gray;
+}
+
+.data {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+}
+
+.progressbar div {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    transition: width 0.1s ease;
+}

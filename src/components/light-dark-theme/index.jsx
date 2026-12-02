@@ -1,8 +1,9 @@
+
 import useLocalStorage from "./uselocalstorage";
 
 import './style.css'
-function App() {
-  const [theme, setTheme] = useLocalStorage("theme", "light");
+function index() {
+  const [theme, setTheme] = useLocalStorage("theme", "light");// since USElocalstorage return value  ie theme = light or dark and updatedvalue ==== setTheme SO NOW updatedvalue and setTheme is same ........
 
   function toggleTheme() {
     setTheme(theme === "light" ? "dark" : "light");
@@ -19,4 +20,4 @@ function App() {
   );
 }
 
-export default App;
+export default index;

@@ -1,20 +1,12 @@
 import React from 'react'
 import { useState } from "react";
 
-function getinitialvalue(key, initialValue) {
-  const saved = localStorage.getItem(key);
-  return saved ? JSON.parse(saved) : initialValue;
-}
 
-
-
-
-
-
-function uselocalstorage(key, initialValue) {
-  const [value, setValue] = useState(() => getinitialvalue(key, initialValue));
-
-  function updateValue(newValue) {
+function uselocalstorage(key, initialvalue) {
+  const [value, setValue] = useState(() => {
+    return JSON.parse(localStorage.getItem(key)) || initialvalue;
+  });
+  function updateValue(newValue) {// when setTheme is called then this run to save the newvalue like light or darkk 
     setValue(newValue);
     localStorage.setItem(key, JSON.stringify(newValue));
   }
@@ -25,3 +17,8 @@ function uselocalstorage(key, initialValue) {
 }
 
 export default uselocalstorage
+
+
+
+
+
